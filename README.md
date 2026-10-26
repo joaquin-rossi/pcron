@@ -1,7 +1,8 @@
 # pcron: probabilistic cron
 
-[![crates.io](https://img.shields.io/crates/v/pcron)](https://crates.io/crates/pcron)
 [![CI](https://github.com/joaquin-rossi/pcron/actions/workflows/ci.yml/badge.svg)](https://github.com/joaquin-rossi/pcron/actions/workflows/ci.yml)
+
+[![crates.io](https://img.shields.io/crates/v/pcron)](https://crates.io/crates/pcron)
 
 Runs commands at random intervals: after each run, the delay until the next one is drawn from a probability distribution.
 
